@@ -1,80 +1,80 @@
-# 凌云班级组件 2 LingYun Class Widgets 2
-
-## 官网: www.yamikani.cn
-
 <div align="center">
-    <img src="/img/Poster.jpg" alt="直观的编辑课表界面" width="100%">
+
+# 凌云班级组件 2 (LingYun Class Widgets 2)
+
+**面向教室交互式一体机（希沃、鸿合等）与个人 Windows 电脑的现代化桌面课表、课堂白板与智慧班级管理套件**
+
+[![官网](https://img.shields.io/badge/官网-yamikani.cn-3b82f6?style=flat-square)](https://www.yamikani.cn)
+[![下载中心](https://img.shields.io/badge/下载-Windows%20%2F%20Android-10b981?style=flat-square)](https://www.yamikani.cn/download)
+[![官方文档](https://img.shields.io/badge/文档-docs.yamikani.cn-6366f1?style=flat-square)](https://docs.yamikani.cn)
+[![系统支持](https://img.shields.io/badge/平台-Windows%207%2F10%2F11%20%7C%20Android%207.0%2B-0ea5e9?style=flat-square)](https://docs.yamikani.cn/intro)
+
+[官方网站](https://www.yamikani.cn) · [立即下载](https://www.yamikani.cn/download) · [使用文档](https://docs.yamikani.cn) · [常见问题 (FAQ)](https://docs.yamikani.cn/faq) · [更新日志](https://www.yamikani.cn/updatelog)
+
 </div>
 
+---
 
+## ✨ 为什么选择凌云班级组件 2？
 
-### 下载与使用方法
-在[发行界面](https://github.com/Yamikani-Flipped/LingYun-Class-Widgets/releases)，下载最新版本，按照指引进行安装，安装完成后运行桌面上的 凌云班级组件 2 即可使用。
+**凌云班级组件 2（目前已迭代至 2.1）** 不只是一个简单的桌面课程表，而是一套覆盖 **课前展示 — 课中授课 — 课后班级管理** 全流程的轻量级桌面套件：
 
-可在系统托盘中找到凌云图标，进行设置、息屏等操作。
+- 🎨 **现代桌面课表与信息中心**：毛玻璃/透明课表卡片、时间线与上课倒计时、调课调休管理、值日生、考勤、今日作业、名言与液态玻璃时钟。
+- 🤖 **AI 课表快速填充**：复制内置提示词，将课表照片或表格发给任意 AI，几十秒生成标准 JSON 一键导入整周课表（[查看教程](https://docs.yamikani.cn/fast_fill)）。
+- ✏️ **全屏课堂白板**：自然书法笔锋、**局部切断橡皮擦**（擦哪里断哪里）、**大面积巴掌擦**、2D/3D 几何图形、图元锁定防误擦、聚光灯与遮光幕布。
+- 📊 **Office / WPS 零侵入 PPT 助手**：放映 PPT 时自动弹出悬浮翻页胶囊与批注画笔，退出后再打开自动提示恢复上次阅读页码（[查看教程](https://docs.yamikani.cn/teaching-tools/floating-and-ppt)）。
+- 🎲 **丰富课堂教具**：多槽位动效随机抽签（支持保底/纯随机模式）、计时器、摄像头视频展台、课堂分贝仪声音监测、一键黑屏模式。
+- 🏆 **班级积分与宠物成长**：课堂评价加减分、积分商店兑换、光荣榜与班级电子宠物养成（[查看教程](https://docs.yamikani.cn/class-points/class-management-and-evaluation)）。
+- 🔗 **大屏双通道协同（Windows + Android）**：专为教室“Android 大屏 + Windows OPS 内嵌电脑”双系统一体机打造，安卓端可在所有系统与信号源最顶层接管悬浮窗、白板与 PPT 遥控（[查看教程](https://docs.yamikani.cn/ecosystem/dual-channel)）。
+- 🛡️ **教室防误触与进程守护**：支持独立密码锁定设置/积分/退出程序，配合独立守护服务与置顶特权，防止学生误关或误操作。
 
-[点击这里](https://www.yamikani.cn/docs/) 查看官方使用文档。
+---
 
-## 远程喊人、远程操作、远程喊人： [service.yamikani.cn](service.yamikani.cn)
+## 📸 界面预览
 
-### 本软件主要功能和特性
-- 桌面显示时间、日期
-- 支持展示课表、值日表、倒计时和当前课程
-- 考勤管理
-- 远程喊人、远程操作、远程喊人,集中管理班级
-- 适合在自习、专注情况下使用的“息屏显示”组件
-- 插件系统
-- 支持集中控制，大部分设置项均支持云同步，完善的多班管理
-- 支持客户端内快捷更新
-- 便捷的课表、时间线编辑
-- 支持[**CSES通用课程表格式**](https://github.com/SmartTeachCN/CSES)（Course Schedule Exchange Schema）
-- 遇到节假日等等情况的调课管理
-- 上下课提醒、预备铃提醒
-- 支持存储多个课表文件，并且可以快速导入导出和切换
-- 软件高度定制化，大部分功能支持设置中修改
-- ... （待完善）
+> 更多高清功能截图请查看 [功能大致介绍](https://docs.yamikani.cn/introduction/contents) 与 [官方文档站](https://docs.yamikani.cn)。
 
-##
+- 桌面课表与核心组件预览：`https://docs.yamikani.cn/img/lingyun-demo.png`
+- 课堂白板与几何工具：`https://docs.yamikani.cn/teaching-tools/whiteboard`
+- 大屏双通道协同：`https://docs.yamikani.cn/ecosystem/dual-channel`
 
-### 截图参考（v2.0.0.12-RC）
-<table border="0" cellspacing="0" cellpadding="10" style="border:none;">
-  <tr style="border:none;">
-    <td style="border:none;">
-      <img src="Resource/png/png1.png" alt="直观的编辑课表界面" width="100%">
-    </td>
-    <td style="border:none;">
-      <img src="Resource/png/png2.png" alt="关于界面" width="100%">
-    </td>
-  </tr>
-  <tr style="border:none;">
-    <td style="border:none;">
-      <img src="Resource/png/png3.png" alt="息屏模式" width="100%">
-    </td>
-    <td style="border:none;">
-      <img src="Resource/png/png4.png" alt="系统深色模式" width="100%">
-    </td>
-  </tr>
-</table>
+---
 
-##
+## 🆚 与常见桌面课表软件的对比
 
-### 相关链接
+| 功能特性 | 常规桌面课表 | 凌云班级组件 2 / 2.1 |
+| --- | :---: | :---: |
+| 桌面课表、时间线、倒计时 | ✅ | ✅（支持 AI 一键填表与调休管理） |
+| 课堂白板（笔锋 / 巴掌擦 / 几何 / 锁定） | ❌ | ✅ |
+| PPT 放映感知悬浮胶囊与进度恢复 | ❌ | ✅（支持 Office & WPS） |
+| 随机点名、计时器、视频展台、分贝仪 | 部分支持 | ✅ 全套内置 |
+| 班级积分评价与宠物成长系统 | ❌ | ✅ |
+| Windows + Android 双系统大屏协同 | ❌ | ✅ |
+| 退出密码锁定与系统级防误杀守护 | 基础自启 | ✅ |
 
-- [凌云bilibili](https://space.bilibili.com/627622081)
+---
 
-- [官网](https://www.yamikani.cn/)
+## 📥 下载与快速上手
 
-- [加入用户QQ交流群](https://qm.qq.com/q/KN7UVWFr6C) 或者 使用QQ群号 `917509031`
+1. 前往官方下载中心获取最新版安装包：👉 **[https://www.yamikani.cn/download](https://www.yamikani.cn/download)**
+   - **Windows 端**：支持 Windows 7 / 10 / 11（推荐 Windows 10/11）。
+   - **Android 端**：支持 Android 7.0+，作为电脑端的远程控制与大屏协同辅助端使用。
+2. 阅读 5 分钟快速上手指南：👉 **[https://docs.yamikani.cn/intro](https://docs.yamikani.cn/intro)**
+3. 常见问题与选型解答：👉 **[https://docs.yamikani.cn/faq](https://docs.yamikani.cn/faq)**
 
-##
+---
 
-### 致谢的第三方app及网站
-> [**Icons8**](https://icons8.com/)
-- 欢迎引导界面的部分3D图片
+## 💬 反馈与交流
 
-> [**智教联盟**](https://forum.smart-teach.cn/)
-- 智教联盟网站的支持和指导
+- **官方文档**：[https://docs.yamikani.cn](https://docs.yamikani.cn)
+- **官方网站**：[https://www.yamikani.cn](https://www.yamikani.cn)
+- **QQ 交流群**：`917509031`（[点击加群](https://qm.qq.com/q/tX0EXORGrS)）
+- **微信号**：`yamikani520`
+- **联系邮箱**：`yamikani@yamikani.cn`
+- **Issue 反馈**：欢迎在本仓库 [议题](https://github.com/Yamikani-Flipped/LingYun-Class-Widgets-2/issues) 中提交使用建议或 Bug 反馈。
 
-##
+---
 
-Copyright © 2024-2025 LingYun.
+<div align="center">
+<sub>如果你正在寻找适用于教室希沃/鸿合一体机的桌面课表、课堂白板或班级管理软件，欢迎 Star 本仓库支持我们！</sub>
+</div>
